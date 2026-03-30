@@ -33,4 +33,43 @@ describe('TodoList', () => {
       expect(todos[1].text).toBe('寫程式');
     });
   });
+
+  describe('toggleTodo', () => {
+    test('toggleTodo changes completed status', () => {
+      const list = new TodoList();
+      const todo = list.addTodo('買牛奶');
+      expect(todo.completed).toBe(false);
+      list.toggleTodo(todo.id);
+      const updatedTodo = list.getTodos().find(t => t.id === todo.id);
+      expect(updatedTodo.completed).toBe(true);
+    });
+
+    test('toggleTodo returns updated todo', () => {
+      const list = new TodoList();
+      const todo = list.addTodo('買牛奶');
+      const updated = list.toggleTodo(todo.id);
+      expect(updated.id).toBe(todo.id);
+      expect(updated.completed).toBe(true);
+    });
+  });
+
+  describe('deleteTodo', () => {
+    test('deleteTodo removes todo', () => {
+      const list = new TodoList();
+      list.addTodo('買牛奶');
+      list.addTodo('寫程式');
+      list.deleteTodo(1);
+      const todos = list.getTodos();
+      expect(todos.length).toBe(1);
+      expect(todos[0].text).toBe('寫程式');
+    });
+
+    test('deleteTodo on non-existent id returns false', () => {
+      const list = new TodoList();
+      list.addTodo('買牛奶');
+      const result = list.deleteTodo(999);
+      expect(result).toBe(false);
+      expect(list.getTodos().length).toBe(1);
+    });
+  });
 });
