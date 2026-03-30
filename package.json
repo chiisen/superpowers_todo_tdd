@@ -1,0 +1,12 @@
+{
+  "name": "superpowers_todo_tdd",
+  "version": "1.0.0",
+  "description": "Todo List with TDD",
+  "main": "src/todo.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
