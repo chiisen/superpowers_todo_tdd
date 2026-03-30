@@ -13,6 +13,10 @@ class TodoList {
     this.todos.push(todo);
     return todo;
   }
+
+  getTodos() {
+    return this.todos;
+  }
 }
 
 module.exports = TodoList;
