@@ -14,6 +14,8 @@
 - GitHub Projects v2 看板 `superpowers_todo_tdd Roadmap`（[連結](https://github.com/users/chiisen/projects/10)）
 - 3 個追蹤 issues：[#1](https://github.com/chiisen/superpowers_todo_tdd/issues/1)、[#2](https://github.com/chiisen/superpowers_todo_tdd/issues/2)、[#3](https://github.com/chiisen/superpowers_todo_tdd/issues/3)
 - `README.md` 新增 Project URL 與 CHANGELOG 連結
+- `LICENSE`（MIT License，Copyright 2026 chiisen）
+- `.editorconfig`：統一編輯器設定（2 空格縮排、LF 換行、UTF-8）
 
 ### Fixed
 - `npm test` 在 sandbox 環境下因 `regex.exec()` 被改為 `/*BLOCKED exec*/` 而失敗；以 `sed` 批次還原為 `exec(`，8 個 Jest 測試全綠

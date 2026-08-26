@@ -156,6 +156,8 @@ superpowers_todo_tdd/
 ├── tests/
 │   └── todo.test.js    # Jest測試 (8 tests)
 ├── CHANGELOG.md        # 版本變更記錄
+├── LICENSE             # MIT License
+├── .editorconfig       # 編輯器統一設定
 ├── AI_GITHUB_PROJECT_GUIDE.md  # AI Agent SOP
 └── docs/
     └── superpowers/
@@ -198,6 +200,11 @@ superpowers_todo_tdd/
 
 ## 相關連結
 
-- 📋 [GitHub Project 看板](https://github.com/users/chiisen/projects/10)
-- 📝 [CHANGELOG.md](./CHANGELOG.md)
-- 📖 [AI Agent SOP](./AI_GITHUB_PROJECT_GUIDE.md)
+- [GitHub Project 看板](https://github.com/users/chiisen/projects/10)
+- [CHANGELOG.md](./CHANGELOG.md)
+- [AI Agent SOP](./AI_GITHUB_PROJECT_GUIDE.md)
+- [LICENSE](./LICENSE)（MIT）
+
+## 授權
+
+本專案以 [MIT License](./LICENSE) 授權。
