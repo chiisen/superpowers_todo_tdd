@@ -155,6 +155,8 @@ superpowers_todo_tdd/
 │   └── todo.js         # TodoList class
 ├── tests/
 │   └── todo.test.js    # Jest測試 (8 tests)
+├── CHANGELOG.md        # 版本變更記錄
+├── AI_GITHUB_PROJECT_GUIDE.md  # AI Agent SOP
 └── docs/
     └── superpowers/
         ├── specs/
@@ -191,3 +193,11 @@ superpowers_todo_tdd/
 - ✅ 寫過最小 GREEN 實作
 - ✅ 執行過 REFACTOR 完善
 - ✅ Git commit 記錄完整
+
+---
+
+## 相關連結
+
+- 📋 [GitHub Project 看板](https://github.com/users/chiisen/projects/10)
+- 📝 [CHANGELOG.md](./CHANGELOG.md)
+- 📖 [AI Agent SOP](./AI_GITHUB_PROJECT_GUIDE.md)
