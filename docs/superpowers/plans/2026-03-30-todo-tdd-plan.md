@@ -1,6 +1,6 @@
 # Todo List TDD Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-step. Steps use checkbox (`- [ ]` → `- [x]`) syntax for tracking.
 
 **Goal:** 建立 Todo List CRUD 模組，完整體驗 TDD Red-Green-Refactor 流程
 
@@ -50,7 +50,7 @@ superpowers_todo_tdd/
 - Create: `src/todo.js` (空檔案)
 - Create: `tests/todo.test.js` (空檔案)
 
-- [ ] **Step 1: 建立 package.json**
+- [x] **Step 1: 建立 package.json**
 
 ```json
 {
@@ -67,29 +67,29 @@ superpowers_todo_tdd/
 }
 ```
 
-- [ ] **Step 2: 安裝 Jest**
+- [x] **Step 2: 安裝 Jest**
 
 Run: `npm install`
 Expected: Jest 安裝完成
 
-- [ ] **Step 3: 建立 src/todo.js 空檔案**
+- [x] **Step 3: 建立 src/todo.js 空檔案**
 
 ```javascript
 // TodoList class will be implemented here
 ```
 
-- [ ] **Step 4: 建立 tests/todo.test.js 空檔案**
+- [x] **Step 4: 建立 tests/todo.test.js 空檔案**
 
 ```javascript
 // Tests will be written here
 ```
 
-- [ ] **Step 5: 验譯 Jest 可運行**
+- [x] **Step 5: 验譯 Jest 可運行**
 
 Run: `npm test`
 Expected: "No tests found" 或 Jest 正常運行
 
-- [ ] **Step 6: Commit**
+- [x] **Step 6: Commit**
 
 ```bash
 git add package.json package-lock.json src/todo.js tests/todo.test.js
@@ -106,7 +106,7 @@ git commit -m "chore: 初始化專案 + Jest配置"
 
 #### RED Phase
 
-- [ ] **Step 1: 寫第一個失敗測試**
+- [x] **Step 1: 寫第一個失敗測試**
 
 ```javascript
 const TodoList = require('../src/todo');
@@ -122,14 +122,14 @@ describe('TodoList', () => {
 });
 ```
 
-- [ ] **Step 2: Run test to verify it fails**
+- [x] **Step 2: Run test to verify it fails**
 
 Run: `npm test`
 Expected: FAIL - "TodoList is not defined" 或 "addTodo is not a function"
 
 #### GREEN Phase (最小實作)
 
-- [ ] **Step 3: 寫最小程式碼讓測試通過**
+- [x] **Step 3: 寫最小程式碼讓測試通過**
 
 ```javascript
 class TodoList {
@@ -141,14 +141,14 @@ class TodoList {
 module.exports = TodoList;
 ```
 
-- [ ] **Step 4: Run test to verify it passes**
+- [x] **Step 4: Run test to verify it passes**
 
 Run: `npm test`
 Expected: PASS - 1 test passed
 
 #### REFACTOR Phase
 
-- [ ] **Step 5: 完善 addTodo實作**
+- [x] **Step 5: 完善 addTodo實作**
 
 ```javascript
 class TodoList {
@@ -171,14 +171,14 @@ class TodoList {
 module.exports = TodoList;
 ```
 
-- [ ] **Step 6: Run test to verify still passes**
+- [x] **Step 6: Run test to verify still passes**
 
 Run: `npm test`
 Expected: PASS - 1 test passed (refactor不應改變測試結果)
 
 #### 第二個測試
 
-- [ ] **Step 7: 寫第二個失敗測試**
+- [x] **Step 7: 寫第二個失敗測試**
 
 ```javascript
 test('addTodo returns todo with unique id', () => {
@@ -190,12 +190,12 @@ test('addTodo returns todo with unique id', () => {
 });
 ```
 
-- [ ] **Step 8: Run test to verify it passes**
+- [x] **Step 8: Run test to verify it passes**
 
 Run: `npm test`
 Expected: PASS - 2 tests passed (因為 REFACTOR 已實作 id)
 
-- [ ] **Step 9: Commit**
+- [x] **Step 9: Commit**
 
 ```bash
 git add tests/todo.test.js src/todo.js
@@ -212,7 +212,7 @@ git commit -m "feat: addTodo with TDD - RED/GREEN/REFACTOR"
 
 #### RED Phase
 
-- [ ] **Step 1: 寫失敗測試**
+- [x] **Step 1: 寫失敗測試**
 
 ```javascript
 describe('getTodos', () => {
@@ -223,14 +223,14 @@ describe('getTodos', () => {
 });
 ```
 
-- [ ] **Step 2: Run test to verify it fails**
+- [x] **Step 2: Run test to verify it fails**
 
 Run: `npm test`
 Expected: FAIL - "list.getTodos is not a function"
 
 #### GREEN Phase (最小實作)
 
-- [ ] **Step 3:寫最小程式碼讓測試通過**
+- [x] **Step 3:寫最小程式碼讓測試通過**
 
 ```javascript
 class TodoList {
@@ -257,14 +257,14 @@ class TodoList {
 module.exports = TodoList;
 ```
 
-- [ ] **Step 4: Run test to verify it passes**
+- [x] **Step 4: Run test to verify it passes**
 
 Run: `npm test`
 Expected: PASS - 3 tests passed
 
 #### REFACTOR Phase
 
-- [ ] **Step 5:完善 getTodos實作**
+- [x] **Step 5:完善 getTodos實作**
 
 ```javascript
 getTodos() {
@@ -272,14 +272,14 @@ getTodos() {
 }
 ```
 
-- [ ] **Step 6: Run test to verify still passes**
+- [x] **Step 6: Run test to verify still passes**
 
 Run: `npm test`
 Expected: PASS - 3 tests passed
 
 #### 第二個測試
 
-- [ ] **Step 7: 寫第二個失敗測試**
+- [x] **Step 7: 寫第二個失敗測試**
 
 ```javascript
 test('getTodos returns all added todos', () => {
@@ -293,12 +293,12 @@ test('getTodos returns all added todos', () => {
 });
 ```
 
-- [ ] **Step 8: Run test to verify it passes**
+- [x] **Step 8: Run test to verify it passes**
 
 Run: `npm test`
 Expected: PASS - 4 tests passed
 
-- [ ] **Step 9: Commit**
+- [x] **Step 9: Commit**
 
 ```bash
 git add tests/todo.test.js src/todo.js
@@ -315,7 +315,7 @@ git commit -m "feat: getTodos with TDD - RED/GREEN/REFACTOR"
 
 #### RED Phase
 
-- [ ] **Step 1: 寫失敗測試**
+- [x] **Step 1: 寫失敗測試**
 
 ```javascript
 describe('toggleTodo', () => {
@@ -330,14 +330,14 @@ describe('toggleTodo', () => {
 });
 ```
 
-- [ ] **Step 2: Run test to verify it fails**
+- [x] **Step 2: Run test to verify it fails**
 
 Run: `npm test`
 Expected: FAIL - "list.toggleTodo is not a function"
 
 #### GREEN Phase (最小實作)
 
-- [ ] **Step 3: 寫最小程式碼讓測試通過**
+- [x] **Step 3: 寫最小程式碼讓測試通過**
 
 ```javascript
 toggleTodo(id) {
@@ -348,14 +348,14 @@ toggleTodo(id) {
 }
 ```
 
-- [ ] **Step 4: Run test to verify it passes**
+- [x] **Step 4: Run test to verify it passes**
 
 Run: `npm test`
 Expected: PASS - 5 tests passed
 
 #### REFACTOR Phase
 
-- [ ] **Step 5: 完善 toggleTodo (支援切換回 false)**
+- [x] **Step 5: 完善 toggleTodo (支援切換回 false)**
 
 ```javascript
 toggleTodo(id) {
@@ -367,14 +367,14 @@ toggleTodo(id) {
 }
 ```
 
-- [ ] **Step 6: Run test to verify still passes**
+- [x] **Step 6: Run test to verify still passes**
 
 Run: `npm test`
 Expected: PASS - 5 tests passed
 
 #### 第二個測試
 
-- [ ] **Step 7: 寫第二個失敗測試**
+- [x] **Step 7: 寫第二個失敗測試**
 
 ```javascript
 test('toggleTodo returns updated todo', () => {
@@ -386,12 +386,12 @@ test('toggleTodo returns updated todo', () => {
 });
 ```
 
-- [ ] **Step 8: Run test to verify it passes**
+- [x] **Step 8: Run test to verify it passes**
 
 Run: `npm test`
 Expected: PASS - 6 tests passed (REFACTOR 已返回 todo)
 
-- [ ] **Step 9: Commit**
+- [x] **Step 9: Commit**
 
 ```bash
 git add tests/todo.test.js src/todo.js
@@ -408,7 +408,7 @@ git commit -m "feat: toggleTodo with TDD - RED/GREEN/REFACTOR"
 
 #### RED Phase
 
-- [ ] **Step 1:寫失敗測試**
+- [x] **Step 1:寫失敗測試**
 
 ```javascript
 describe('deleteTodo', () => {
@@ -424,14 +424,14 @@ describe('deleteTodo', () => {
 });
 ```
 
-- [ ] **Step 2: Run test to verify it fails**
+- [x] **Step 2: Run test to verify it fails**
 
 Run: `npm test`
 Expected: FAIL - "list.deleteTodo is not a function"
 
 #### GREEN Phase (最小實作)
 
-- [ ] **Step 3:寫最小程式碼讓測試通過**
+- [x] **Step 3:寫最小程式碼讓測試通過**
 
 ```javascript
 deleteTodo(id) {
@@ -442,14 +442,14 @@ deleteTodo(id) {
 }
 ```
 
-- [ ] **Step 4: Run test to verify it passes**
+- [x] **Step 4: Run test to verify it passes**
 
 Run: `npm test`
 Expected: PASS - 7 tests passed
 
 #### REFACTOR Phase
 
-- [ ] **Step 5: 完善 deleteTodo (返回 boolean)**
+- [x] **Step 5: 完善 deleteTodo (返回 boolean)**
 
 ```javascript
 deleteTodo(id) {
@@ -462,14 +462,14 @@ deleteTodo(id) {
 }
 ```
 
-- [ ] **Step 6: Run test to verify still passes**
+- [x] **Step 6: Run test to verify still passes**
 
 Run: `npm test`
 Expected: PASS - 7 tests passed
 
 #### 第二個測試
 
-- [ ] **Step 7: 寫第二個失敗測試**
+- [x] **Step 7: 寫第二個失敗測試**
 
 ```javascript
 test('deleteTodo on non-existent id returns false', () => {
@@ -481,12 +481,12 @@ test('deleteTodo on non-existent id returns false', () => {
 });
 ```
 
-- [ ] **Step 8: Run test to verify it passes**
+- [x] **Step 8: Run test to verify it passes**
 
 Run: `npm test`
 Expected: PASS - 8 tests passed
 
-- [ ] **Step 9: Commit**
+- [x] **Step 9: Commit**
 
 ```bash
 git add tests/todo.test.js src/todo.js
@@ -500,19 +500,19 @@ git commit -m "feat: deleteTodo with TDD - RED/GREEN/REFACTOR"
 **Files:**
 - None
 
-- [ ] **Step 1: Run all tests**
+- [x] **Step 1: Run all tests**
 
 Run: `npm test`
 Expected: 8 tests passed, all green
 
-- [ ] **Step 2: 验譯 TDD流程記錄**
+- [x] **Step 2: 验譯 TDD流程記錄**
 
 檢查每個函數的 Git commit 是否包含：
 - RED: 測試先寫
 - GREEN: 最小實作
 - REFACTOR: 完善
 
-- [ ] **Step 3: 更新 README記錄 TDD流程**
+- [x] **Step 3: 更新 README記錄 TDD流程**
 
 記錄每個 Task 的 Red-Green-Refactor 步骤。
 
